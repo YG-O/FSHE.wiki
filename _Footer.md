@@ -1,1 +1,1 @@
-FSHE · GPL-3.0 · <https://github.com/YG-O/FSHE>
+FSHE · GPL-3.0 · <https://github.com/FSHE-Community/FSHE>
